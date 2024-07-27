@@ -1,3 +1,4 @@
+### ![SeekPay.png](https://pedrorosemberg.github.io/seekpay/seekpay.png)
 # SEEKPAY - Sua nova solução financeira. By CodeverBR
 
 A SeekPay está sendo desenvolvida pela Codever Tecnologia do Brasil para ser utilziada como um programa de Gestão Financeira e DREs para PFs e PJs, como uma solução GRATUITA para os demais apps e softwares de gestão.
@@ -33,6 +34,3 @@ Tela onde você gerenciará as conexões bancárias para sincronização via men
 
 #Teste gratuitamente o programa em:
 https://pedrorosemberg.github.io/seekpay/#
-
-![SeekPay.png](https://pedrorosemberg.github.io/seekpay/seekpay.png)
-**Copyright 2024 Codever Tecnologia do Brasil & Pedro Rosemberg**
